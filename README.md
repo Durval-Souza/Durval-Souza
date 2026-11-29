@@ -1,6 +1,6 @@
 <img width="100%" height="450" alt="image_314e759a" src="https://github.com/user-attachments/assets/78d46ed6-96ac-4a7d-916f-9d43c1854447" />
 
-                            Tenho 27 anos e estou estudando para ser um desenvolvedor Front-End!
+                            Tenho 27 anos e estou estudando para ser um desenvolvedor FullStack!
                             
               Sou apaixonado por tecnologia e meu objetivo é aprender a desenvolver projetos intuitivos e práticos. 
 
